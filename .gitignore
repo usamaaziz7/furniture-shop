@@ -1,0 +1,28 @@
+# Dependencies
+/final-year-project/node_modules/
+/server/node_modules/
+
+# Environment variables
+/config/.env
+/secrets/.env
+
+# Build output
+/build/
+/dist/
+/public/build/
+
+# Logs
+/logs/
+/var/log/*.log
+
+# OS generated files
+/.DS_Store
+/Thumbs.db
+
+# IDE/VS Code
+/.vscode/
+/.idea/
+
+# Other
+/__pycache__/
+/*.pyc
